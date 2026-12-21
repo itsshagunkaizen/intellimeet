@@ -1,0 +1,41 @@
+﻿
+backend/.venv/
+backend/.venv312/
+backend/intellimeet.db*
+backend/__pycache__/
+.env
+
+/backend/.env.ai
+
+# Dependencies and virtual environments
+node_modules/
+.venv*/
+__pycache__/
+*.pyc
+
+# Private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Generated files
+dist/
+.vite/
+*.log
+*.bak
+
+# Local media server and recordings
+media-server/
+recordings/
+uploads/
+

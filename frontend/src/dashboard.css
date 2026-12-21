@@ -1,0 +1,143 @@
+﻿.dashboard-v2 .content {
+  max-width:1500px;
+}
+
+.dashboard-hero {
+  background:radial-gradient(ellipse at 90% 30%,#3d2a60,#181727 65%);
+  border:1px solid #44365f;
+  border-radius:18px;
+  padding:36px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.dashboard-hero h2 {
+  font:700 clamp(27px,3vw,42px) "Space Grotesk",sans-serif;
+  letter-spacing:-1.4px;
+}
+
+.dashboard-hero p {
+  color:#aaa5be;
+  margin-top:12px;
+  font-size:14px;
+}
+
+.hero-symbol {
+  width:135px;
+  height:135px;
+  display:grid;
+  place-items:center;
+  border-radius:35px;
+  background:linear-gradient(145deg,#9778f6,#53349c);
+  box-shadow:0 0 65px #8756ff40;
+  flex-shrink:0;
+}
+
+.dashboard-online {
+  display:flex;
+  align-items:center;
+  gap:9px;
+  color:#a7a6bb;
+  font-size:13px;
+}
+
+.online-dot,.offline-dot {
+  width:8px;
+  height:8px;
+  border-radius:50%;
+}
+
+.online-dot {
+  background:#7bd7a5;
+}
+
+.offline-dot {
+  background:#f18c9c;
+}
+
+.upcoming-section {
+  background:#141520;
+  border:1px solid #262739;
+  border-radius:15px;
+  padding:23px;
+  margin-bottom:24px;
+}
+
+.upcoming-row {
+  display:flex;
+  align-items:center;
+  gap:14px;
+  padding:14px 0;
+  border-top:1px solid #292a3c;
+}
+
+.empty-state {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px;
+  padding:28px 14px;
+  color:#9293aa;
+  font-size:13px;
+}
+
+.empty-state button {
+  background:none;
+  border:none;
+  color:#b59cff;
+}
+
+.history-dialog {
+  max-width:600px;
+}
+
+.notes-label {
+  display:block;
+  margin:20px 0 10px;
+  color:#c5c2d6;
+  font-size:14px;
+}
+
+.history-notes {
+  width:100%;
+  min-height:220px;
+  border:1px solid #39384e;
+  background:#10111b;
+  color:#eeebf8;
+  border-radius:10px;
+  padding:14px;
+  font:inherit;
+  line-height:1.8;
+  resize:vertical;
+}
+
+.profile {
+  overflow:hidden;
+}
+
+.profile small {
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+.account-settings {
+  display:grid;
+  gap:20px;
+}
+
+.account-settings .avatar {
+  width:65px;
+  height:65px;
+  font-size:22px;
+}
+
+@media(max-width:800px) {
+  .hero-symbol {
+    display:none;
+  }
+  .dashboard-hero {
+    padding:23px;
+  }
+}
