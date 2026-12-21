@@ -12,7 +12,7 @@ from meeting_history import lookup_room
 router = APIRouter()
 live_rooms = {}
 
-MAX_PARTICIPANTS = 600
+MAX_PARTICIPANTS = max(2, min(600, int(os.getenv("MAX_PARTICIPANTS", "600"))))
 MAX_STAGE = 8
 
 from runtime_config import is_allowed_origin
@@ -461,4 +461,5 @@ async def hybrid_meeting(websocket: WebSocket, room_code: str):
 
         if not room["active"] and not room["waiting"]:
             live_rooms.pop(room_code, None)
+
 
